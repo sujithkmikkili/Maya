@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Maya — Lifelike Style &amp; Talk Studio</title>
+  <title>Bhanvi's Live Style &amp; Talk Studio</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --ivory: #faf6f1;
-      --champagne: #f2e6d8;
+      --pearl: #faf7f4;
+      --champagne: #f2e7dc;
       --rosegold: #c88d7c;
-      --rosegold-dark: #a36453;
+      --rosegold-dark: #a26352;
       --espresso: #2c221e;
     }
 
@@ -30,7 +30,7 @@
       height: 100dvh;
       width: 100vw;
       overflow: hidden;
-      background: radial-gradient(circle at 30% 20%, #fffaf4 0%, #f3e4d5 52%, #e4cdba 100%);
+      background: radial-gradient(circle at 30% 20%, #fffaf5 0%, #f4e6d8 52%, #e6d1bf 100%);
       color: var(--espresso);
     }
 
@@ -38,17 +38,17 @@
       font-family: 'Playfair Display', Georgia, serif;
     }
 
-    /* Luxury Frosted Glassmorphism */
+    /* Warm Pearl & Rose-Gold Glassmorphism */
     .glass-panel {
-      background: rgba(255, 252, 248, 0.84);
+      background: rgba(255, 252, 249, 0.86);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
-      border: 1px solid rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.82);
       box-shadow: 0 14px 40px rgba(44, 34, 30, 0.09);
     }
 
     .glass-chip {
-      background: rgba(255, 252, 248, 0.8);
+      background: rgba(255, 252, 249, 0.82);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border: 1px solid rgba(200, 141, 124, 0.28);
@@ -57,38 +57,38 @@
     /* Living Portrait Animations */
     @keyframes organicBreathe {
       0%, 100% { transform: scale(1) translateY(0px); }
-      50% { transform: scale(1.016) translateY(-3px); }
+      50% { transform: scale(1.015) translateY(-3px); }
     }
 
     @keyframes microBounce {
       0% { transform: scale(1); }
-      30% { transform: scale(1.035) translateY(-5px); }
-      65% { transform: scale(0.99) translateY(1px); }
+      32% { transform: scale(1.032) translateY(-5px); }
+      68% { transform: scale(0.992) translateY(1px); }
       100% { transform: scale(1); }
     }
 
     @keyframes talkPulse {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(200, 141, 124, 0.65), 0 18px 46px rgba(44, 34, 30, 0.22); }
-      50% { box-shadow: 0 0 0 14px rgba(200, 141, 124, 0), 0 22px 54px rgba(200, 141, 124, 0.38); }
+      0%, 100% { box-shadow: 0 0 0 0 rgba(200, 141, 124, 0.68), 0 18px 46px rgba(44, 34, 30, 0.22); }
+      50% { box-shadow: 0 0 0 14px rgba(200, 141, 124, 0), 0 22px 54px rgba(200, 141, 124, 0.4); }
     }
 
     @keyframes studioShimmer {
-      0% { transform: translateX(-120%) skewX(-18deg); }
-      100% { transform: translateX(220%) skewX(-18deg); }
+      0% { transform: translateX(-125%) skewX(-18deg); }
+      100% { transform: translateX(225%) skewX(-18deg); }
     }
 
     @keyframes waveRing {
-      0% { transform: translate(-50%, -50%) scale(0.84); opacity: 0.78; }
-      100% { transform: translate(-50%, -50%) scale(1.32); opacity: 0; }
+      0% { transform: translate(-50%, -50%) scale(0.84); opacity: 0.8; }
+      100% { transform: translate(-50%, -50%) scale(1.34); opacity: 0; }
     }
 
     @keyframes floatUp {
       0% { opacity: 1; transform: translate(-50%, -50%) scale(0.75); }
-      100% { opacity: 0; transform: translate(-50%, -140px) scale(1.22); }
+      100% { opacity: 0; transform: translate(-50%, -135px) scale(1.22); }
     }
 
     @keyframes flyTreat {
-      0% { opacity: 1; transform: translate(var(--sx), var(--sy)) scale(1.25) rotate(-12deg); }
+      0% { opacity: 1; transform: translate(var(--sx), var(--sy)) scale(1.28) rotate(-12deg); }
       72% { opacity: 1; transform: translate(0px, -16px) scale(1.0) rotate(8deg); }
       100% { opacity: 0; transform: translate(0px, -6px) scale(0.25) rotate(18deg); }
     }
@@ -103,7 +103,7 @@
     }
 
     .portrait-bounce {
-      animation: microBounce 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      animation: microBounce 0.52s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .speaking-glow {
@@ -114,7 +114,7 @@
       content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(110deg, transparent 25%, rgba(255, 250, 244, 0.45) 50%, transparent 75%);
+      background: linear-gradient(110deg, transparent 25%, rgba(255, 250, 244, 0.42) 50%, transparent 75%);
       background-size: 200% 100%;
       animation: shimmerSweep 1.6s linear infinite;
     }
@@ -172,14 +172,37 @@
       transform: scale(0.95);
     }
 
+    /* Draggable Live Accessory Stickers */
+    .placed-sticker {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      cursor: grab;
+      touch-action: none;
+      z-index: 26;
+      filter: drop-shadow(0 6px 10px rgba(44, 34, 30, 0.25));
+      transition: box-shadow 0.15s ease;
+    }
+    .placed-sticker:active {
+      cursor: grabbing;
+    }
+    .placed-sticker.selected {
+      outline: 2px dashed rgba(255, 255, 255, 0.92);
+      outline-offset: 4px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
 </head>
 <body class="flex flex-col lg:flex-row">
 
+  <!-- Hidden Local File Input for Private Photo Upload -->
+  <input id="photoUploadInput" type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event)" />
+
   <!-- =====================================================================
-       LEFT / CENTER: PHOTOREALISTIC LIVING PORTRAIT STAGE
+       LEFT / CENTER: BHANVI'S LIVING PORTRAIT STAGE
        ===================================================================== -->
   <section id="stage" class="relative flex-1 min-h-0 flex flex-col items-center justify-between overflow-hidden px-3 sm:px-5 pt-3 pb-2">
 
@@ -191,48 +214,47 @@
 
     <!-- TOP STUDIO BAR -->
     <header class="w-full flex items-center justify-between gap-2 z-30 shrink-0">
-      <div class="flex items-center gap-2 flex-wrap">
+      <div class="flex items-center gap-1.5 sm:gap-2 flex-wrap">
         <div class="glass-chip px-3 py-1.5 rounded-full flex items-center gap-2 shadow-sm">
-          <span class="font-editorial font-bold text-sm sm:text-base tracking-wide text-[#2c221e]">MAYA</span>
-          <span class="hidden sm:inline text-[10px] uppercase tracking-[0.18em] text-[#8c675b] font-semibold">Lifelike Studio</span>
+          <span class="font-editorial font-bold text-sm sm:text-base tracking-wide text-[#2c221e]">BHANVI</span>
+          <span class="hidden sm:inline text-[10px] uppercase tracking-[0.16em] text-[#8c675b] font-semibold">Live Studio</span>
         </div>
 
-        <!-- Mood / Energy / Style Meters -->
-        <div class="glass-chip px-2.5 sm:px-3.5 py-1.5 rounded-full flex items-center gap-2.5 text-[11px] font-semibold text-[#5a463f]">
-          <div class="flex items-center gap-1" title="Mood">
+        <!-- Privacy Pill -->
+        <div class="hidden md:flex glass-chip px-2.5 py-1.5 rounded-full items-center gap-1 text-[10px] font-semibold text-[#6e564c]" title="Photos stay 100% on your device in browser storage">
+          <span>🔒</span><span>Private on this device</span>
+        </div>
+
+        <!-- Happiness & Energy Meters -->
+        <div class="glass-chip px-2.5 sm:px-3 py-1.5 rounded-full flex items-center gap-2 text-[11px] font-semibold text-[#5a463f]">
+          <div class="flex items-center gap-1" title="Happiness">
             <span>💖</span>
-            <div class="w-8 sm:w-12 h-1.5 bg-[#e8ddd4] rounded-full overflow-hidden">
-              <div id="moodBar" class="h-full bg-gradient-to-r from-[#df9487] to-[#b85d63] transition-all duration-300" style="width:92%"></div>
+            <div class="w-8 sm:w-11 h-1.5 bg-[#e8ddd4] rounded-full overflow-hidden">
+              <div id="moodBar" class="h-full bg-gradient-to-r from-[#df9487] to-[#b85d63] transition-all duration-300" style="width:94%"></div>
             </div>
           </div>
           <div class="flex items-center gap-1" title="Energy">
             <span>⚡</span>
-            <div class="w-8 sm:w-12 h-1.5 bg-[#e8ddd4] rounded-full overflow-hidden">
-              <div id="energyBar" class="h-full bg-gradient-to-r from-[#dfb778] to-[#b88642] transition-all duration-300" style="width:86%"></div>
+            <div class="w-8 sm:w-11 h-1.5 bg-[#e8ddd4] rounded-full overflow-hidden">
+              <div id="energyBar" class="h-full bg-gradient-to-r from-[#dfb778] to-[#b88642] transition-all duration-300" style="width:88%"></div>
             </div>
           </div>
-          <div class="hidden sm:flex items-center gap-1" title="Style">
-            <span>✨</span>
-            <div class="w-10 h-1.5 bg-[#e8ddd4] rounded-full overflow-hidden">
-              <div id="styleBar" class="h-full bg-gradient-to-r from-[#b892c9] to-[#8f63a8] transition-all duration-300" style="width:90%"></div>
-            </div>
-          </div>
-          <div class="flex items-center gap-1 pl-1 border-l border-[#e2d2c5] text-[#a36453] font-bold" title="Style Stars">
-            <span>⭐</span><span id="starCount">120</span>
+          <div class="flex items-center gap-1 pl-1 border-l border-[#e2d2c5] text-[#a26352] font-bold" title="Studio Stars">
+            <span>⭐</span><span id="starCount">150</span>
           </div>
         </div>
       </div>
 
-      <!-- Studio Utility Buttons -->
+      <!-- Top Action Buttons -->
       <div class="flex items-center gap-1.5 shrink-0">
-        <button onclick="downloadCurrentPhoto()" class="studio-btn glass-chip text-[#2c221e] text-xs font-semibold px-2.5 sm:px-3 py-1.5 rounded-full shadow-sm flex items-center gap-1" title="Download High-Res PNG">
+        <button id="topUploadBtn" onclick="triggerPhotoUpload()" class="studio-btn bg-gradient-to-r from-[#c88d7c] to-[#a26352] text-white text-[11px] sm:text-xs font-semibold px-2.5 sm:px-3.5 py-1.5 rounded-full shadow-sm flex items-center gap-1">
+          <span>📷</span><span id="topUploadLabel">Add Bhanvi's Photo</span>
+        </button>
+        <button onclick="downloadKeepsakePhoto()" class="studio-btn glass-chip text-[#2c221e] text-xs font-semibold px-2.5 sm:px-3 py-1.5 rounded-full shadow-sm flex items-center gap-1" title="Save Keepsake PNG">
           <span>📸</span><span class="hidden md:inline">Save Photo</span>
         </button>
         <button onclick="toggleMute()" id="muteBtn" class="studio-btn glass-chip w-8 h-8 rounded-full flex items-center justify-center text-sm" title="Mute / Unmute">
           🔊
-        </button>
-        <button onclick="resetStudio()" class="studio-btn glass-chip w-8 h-8 rounded-full flex items-center justify-center text-sm" title="Reset Look">
-          ↺
         </button>
       </div>
     </header>
@@ -242,39 +264,64 @@
       <p id="speechText" class="text-xs sm:text-sm font-medium text-[#2c221e] leading-snug"></p>
     </div>
 
-    <!-- CENTER PORTRAIT FRAME (PHOTOREALISTIC AI PORTRAIT + PARALLAX + TOUCH ZONES) -->
+    <!-- CENTER PORTRAIT FRAME -->
     <div class="relative flex-1 w-full flex items-center justify-center min-h-0 my-1.5">
       <div id="parallaxWrap" class="relative h-full max-h-[520px] lg:max-h-[70vh] aspect-[3/4] flex items-center justify-center transition-transform duration-200 ease-out"
            ondragover="event.preventDefault()" ondrop="handleTreatDrop(event)">
 
         <!-- Portrait Card -->
-        <div id="portraitFrame" class="relative w-full h-full rounded-[2rem] overflow-hidden shadow-2xl border-2 border-white/85 bg-[#efe3d6] transition-all duration-300">
-          <!-- Photorealistic Generated Image -->
-          <img id="mayaImg" alt="Maya Lifelike Portrait" class="w-full h-full object-cover object-top portrait-breathe transition-all duration-500 opacity-0" />
+        <div id="portraitFrame" class="relative w-full h-full rounded-[2rem] overflow-hidden shadow-2xl border-2 border-white/90 bg-[#efe4d8] transition-all duration-300">
 
-          <!-- Subtle Real-Time Studio Lighting / Glam Filter Overlay -->
+          <!-- Real Uploaded or Generated Photo -->
+          <img id="bhanviImg" alt="Bhanvi Studio Portrait" class="hidden w-full h-full object-cover object-top portrait-breathe transition-all duration-500" />
+
+          <!-- Subtle Real-Time Photo Lighting Filter Overlay -->
           <div id="liveTintOverlay" class="absolute inset-0 pointer-events-none transition-all duration-500"></div>
           <div class="studio-light-glint"></div>
 
-          <!-- Direct Touch Play Hotspots (Hair/Head, Cheeks, Shoulders) -->
-          <div onclick="tapMaya('hair', event)" title="Tap Maya's hair" class="absolute top-[4%] left-[22%] w-[56%] h-[22%] cursor-pointer z-20"></div>
-          <div onclick="tapMaya('cheek', event)" title="Tap Maya's cheeks" class="absolute top-[28%] left-[26%] w-[48%] h-[20%] cursor-pointer z-20"></div>
-          <div onclick="tapMaya('shoulder', event)" title="Tap Maya's outfit" class="absolute top-[52%] left-[15%] w-[70%] h-[42%] cursor-pointer z-20"></div>
-
-          <!-- Polished AI Rendering Shimmer Overlay -->
-          <div id="renderOverlay" class="absolute inset-0 bg-[#2c221e]/55 backdrop-blur-md z-30 flex flex-col items-center justify-center p-5 text-center shimmer-overlay transition-opacity duration-300">
-            <div class="w-11 h-11 rounded-full border-[3px] border-[#f2e6d8]/30 border-t-[#f2e6d8] animate-spin mb-3"></div>
-            <p id="renderStatus" class="font-editorial text-lg sm:text-xl text-[#fffaf4] font-semibold tracking-wide">Welcoming Maya to the studio...</p>
-            <p class="text-[11px] text-[#f2e6d8]/85 mt-1">Creating lifelike studio photography</p>
+          <!-- Starry Frame Overlay (when toggled) -->
+          <div id="starryFrameOverlay" class="hidden absolute inset-0 pointer-events-none z-24 rounded-[1.85rem] border-[6px] border-[#f6d99c]/85 shadow-[inset_0_0_28px_rgba(246,217,156,0.55)]">
+            <span class="absolute top-2 left-3 text-xl drop-shadow">✨</span>
+            <span class="absolute top-2 right-3 text-xl drop-shadow">🌟</span>
+            <span class="absolute bottom-2 left-3 text-xl drop-shadow">🌟</span>
+            <span class="absolute bottom-2 right-3 text-xl drop-shadow">✨</span>
           </div>
 
-          <!-- Graceful Error + Retry Overlay -->
-          <div id="errorOverlay" class="hidden absolute inset-0 bg-[#2c221e]/80 backdrop-blur-md z-40 flex flex-col items-center justify-center p-6 text-center">
-            <span class="text-3xl mb-2">✨</span>
-            <p id="errorMessage" class="text-sm text-[#fffaf4] font-medium mb-4 max-w-xs">Maya's studio camera needed a quick moment.</p>
-            <button onclick="retryLastRender()" class="studio-btn bg-gradient-to-r from-[#c88d7c] to-[#a36453] text-white text-xs font-semibold px-5 py-2.5 rounded-full shadow-lg">
-              Try Again ✨
-            </button>
+          <!-- Direct Tap-to-Play Layer (behind placed stickers) -->
+          <div id="tapLayer" onclick="tapPortrait(event)" class="hidden absolute inset-0 cursor-pointer z-20" title="Tap to play!"></div>
+
+          <!-- Instant Live Accessories Sticker Layer -->
+          <div id="stickerLayer" class="absolute inset-0 pointer-events-none z-25"></div>
+
+          <!-- Inviting Welcome / Empty State (Before Photo Upload) -->
+          <div id="welcomeOverlay" class="absolute inset-0 z-30 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-[#fffaf5]/95 via-[#f6e8db]/95 to-[#ebd5c3]/95">
+            <div class="w-16 h-16 rounded-full bg-white/90 shadow-md border border-[#e3cfc0] flex items-center justify-center text-3xl mb-3">
+              ✨
+            </div>
+            <h1 class="font-editorial text-xl sm:text-2xl font-bold text-[#2c221e] leading-tight">
+              Welcome to Bhanvi's Studio
+            </h1>
+            <p class="text-xs sm:text-sm text-[#6e564c] mt-2 max-w-[250px] leading-relaxed">
+              Add a real photo of Bhanvi to dress up, add sparkles, feed treats, and play Copy Me voice echo!
+            </p>
+            <div class="mt-5 flex flex-col gap-2.5 w-full max-w-[230px]">
+              <button onclick="triggerPhotoUpload()" class="studio-btn w-full bg-gradient-to-r from-[#c88d7c] to-[#a26352] text-white text-xs sm:text-sm font-semibold py-3 px-4 rounded-xl shadow-md flex items-center justify-center gap-1.5">
+                <span>📷</span><span>Add Bhanvi's Photo</span>
+              </button>
+              <button onclick="generateStudioModel()" class="studio-btn w-full bg-white/90 hover:bg-white text-[#2c221e] border border-[#dfc9b9] text-xs font-semibold py-2.5 px-4 rounded-xl shadow-sm flex items-center justify-center gap-1.5">
+                <span>✨</span><span>Generate Studio Model</span>
+              </button>
+            </div>
+            <p class="text-[10px] text-[#8c675b] mt-4 flex items-center gap-1">
+              <span>🔒</span><span>100% private — stays only on this device</span>
+            </p>
+          </div>
+
+          <!-- AI Rendering Shimmer Overlay -->
+          <div id="renderOverlay" class="hidden opacity-0 pointer-events-none absolute inset-0 bg-[#2c221e]/58 backdrop-blur-md z-35 flex flex-col items-center justify-center p-5 text-center shimmer-overlay transition-opacity duration-300">
+            <div class="w-11 h-11 rounded-full border-[3px] border-[#f2e6d8]/30 border-t-[#f2e6d8] animate-spin mb-3"></div>
+            <p id="renderStatus" class="font-editorial text-lg sm:text-xl text-[#fffaf4] font-semibold tracking-wide">Styling Bhanvi's look...</p>
+            <p class="text-[11px] text-[#f2e6d8]/85 mt-1">Creating lifelike studio photography</p>
           </div>
         </div>
 
@@ -286,12 +333,12 @@
       </div>
     </div>
 
-    <!-- SESSION LOOKBOOK STRIP (CACHED LOOKS) -->
+    <!-- SESSION LOOKBOOK STRIP -->
     <div class="w-full max-w-xl z-20 shrink-0">
       <div class="glass-chip rounded-2xl px-2.5 py-1.5 flex items-center gap-2">
         <span class="text-[10px] uppercase tracking-[0.14em] font-bold text-[#8c675b] shrink-0 pl-1">Lookbook</span>
         <div id="lookbookStrip" class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5 flex-1">
-          <span class="text-[11px] text-[#8c675b]/80 italic">Your styled photos will appear here...</span>
+          <span class="text-[11px] text-[#8c675b]/80 italic">Upload Bhanvi's photo or generate a look to start...</span>
         </div>
       </div>
     </div>
@@ -301,122 +348,116 @@
        RIGHT (DESKTOP) / BOTTOM (MOBILE): SLEEK STUDIO CONTROL PANEL
        ===================================================================== -->
   <aside class="w-full lg:w-[400px] xl:w-[430px] h-[44dvh] lg:h-full glass-panel rounded-t-3xl lg:rounded-none lg:rounded-l-3xl flex flex-col shrink-0 z-30">
-    <!-- Category Navigation Tabs -->
-    <nav class="flex items-center px-2 pt-2.5 pb-2 gap-1 border-b border-[#e8d9cd] overflow-x-auto no-scrollbar shrink-0">
-      <button onclick="setTab('style')" data-tab="style" class="tab-btn studio-btn px-2.5 py-1.5 rounded-xl text-[11px] font-semibold shrink-0">Style</button>
-      <button onclick="setTab('hair')" data-tab="hair" class="tab-btn studio-btn px-2.5 py-1.5 rounded-xl text-[11px] font-semibold shrink-0">Hair</button>
-      <button onclick="setTab('makeup')" data-tab="makeup" class="tab-btn studio-btn px-2.5 py-1.5 rounded-xl text-[11px] font-semibold shrink-0">Makeup</button>
-      <button onclick="setTab('accessories')" data-tab="accessories" class="tab-btn studio-btn px-2.5 py-1.5 rounded-xl text-[11px] font-semibold shrink-0">Accessories</button>
-      <button onclick="setTab('scenes')" data-tab="scenes" class="tab-btn studio-btn px-2.5 py-1.5 rounded-xl text-[11px] font-semibold shrink-0">Scenes</button>
-      <button onclick="setTab('treats')" data-tab="treats" class="tab-btn studio-btn px-2.5 py-1.5 rounded-xl text-[11px] font-semibold shrink-0">Treats</button>
-      <button onclick="setTab('talk')" data-tab="talk" class="tab-btn studio-btn px-2.5 py-1.5 rounded-xl text-[11px] font-semibold shrink-0">Talk</button>
+    <!-- 4 Main Studio Tabs -->
+    <nav class="grid grid-cols-4 px-2 pt-2.5 pb-2 gap-1.5 border-b border-[#e8d9cd] shrink-0">
+      <button onclick="setTab('stickers')" data-tab="stickers" class="tab-btn studio-btn py-2 px-1 rounded-xl text-[11px] font-semibold text-center">✨ Photo &amp; Stickers</button>
+      <button onclick="setTab('ai')" data-tab="ai" class="tab-btn studio-btn py-2 px-1 rounded-xl text-[11px] font-semibold text-center">👗 AI Makeover</button>
+      <button onclick="setTab('feed')" data-tab="feed" class="tab-btn studio-btn py-2 px-1 rounded-xl text-[11px] font-semibold text-center">🧁 Feed</button>
+      <button onclick="setTab('talk')" data-tab="talk" class="tab-btn studio-btn py-2 px-1 rounded-xl text-[11px] font-semibold text-center">🎙️ Talk</button>
     </nav>
 
     <!-- Scrollable Tab Content -->
-    <div id="panelBody" class="flex-1 overflow-y-auto px-3.5 py-3 space-y-3 no-scrollbar"></div>
-
-    <!-- Prominent Transform & Surprise Action Footer -->
-    <div id="transformFooter" class="px-3.5 py-2.5 border-t border-[#e8d9cd] bg-[#fffaf4]/70 flex items-center gap-2 shrink-0">
-      <button id="transformBtn" onclick="applyMakeover()" class="studio-btn flex-1 bg-gradient-to-r from-[#c88d7c] to-[#a36453] text-white text-xs sm:text-sm font-semibold py-2.5 px-4 rounded-xl shadow-md flex items-center justify-center gap-1.5">
-        <span>Transform Look ✨</span>
-      </button>
-      <button id="surpriseBtn" onclick="surpriseMakeover()" class="studio-btn bg-[#2c221e] text-[#faf6f1] text-xs font-semibold py-2.5 px-3.5 rounded-xl shadow-sm flex items-center gap-1 shrink-0" title="Surprise Makeover">
-        <span>🎲</span><span class="hidden sm:inline">Surprise</span>
-      </button>
-    </div>
+    <div id="panelBody" class="flex-1 overflow-y-auto px-3.5 py-3 space-y-3.5 no-scrollbar"></div>
   </aside>
 
-  <!-- Subtle Status Toast -->
-  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-[#2c221e]/92 text-[#faf6f1] text-xs font-medium px-4 py-2 rounded-full shadow-lg opacity-0 pointer-events-none transition-opacity duration-300 z-50"></div>
+  <!-- Subtle Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-[#2c221e]/92 text-[#faf6f1] text-xs font-medium px-4 py-2 rounded-full shadow-lg opacity-0 pointer-events-none transition-opacity duration-300 z-50 text-center max-w-[90vw]"></div>
 
   <script>
     // =========================================================================
-    // 1. STUDIO CATALOGS & STATE
+    // 1. CATALOGS, CONFIG & STATE
     // =========================================================================
-    const apiKey = ""; // Runtime-provided by Canvas
+    const apiKey = ""; // Provided automatically in Canvas runtime
     const IMAGE_MODEL = "gemini-3.1-flash-image";
     const TEXT_MODEL  = "gemini-3-flash-preview";
+    const STORAGE_KEY_PHOTO = "bhanvi_studio_base_photo_v1";
 
-    const OUTFITS = [
-      { id: "Pastel Lavender Gown",       label: "Pastel Lavender Gown",       desc: "chic modest pastel lavender flowing evening gown with delicate satin sheen" },
-      { id: "Royal Blue & Gold Lehenga",  label: "Royal Blue & Gold Lehenga",  desc: "royal blue and gold silk lehenga choli with delicate gold zari embroidery and draped dupatta" },
-      { id: "Chic Pink Tweed Set",        label: "Pink Tweed Jacket & Skirt",  desc: "chic tailored pastel pink tweed jacket and matching skirt with pearl buttons" },
-      { id: "Sunlit Floral Sundress",     label: "Sunlit Floral Sundress",     desc: "breezy modest sunlit ivory floral midi sundress with soft puffed sleeves" },
-      { id: "Cream Cashmere Sweater",     label: "Cream Cashmere Sweater",     desc: "cozy luxury cream cashmere knit sweater with delicate gold jewelry" },
-      { id: "Starry Midnight Dress",      label: "Starry Midnight Party Dress", desc: "elegant modest midnight navy party dress with subtle starry shimmer" }
+    // Instant Zero-Wait Lighting Filters
+    const LIGHTING_FILTERS = [
+      { id: "Original",      css: "none",                                       tint: "transparent" },
+      { id: "Warm Glow",     css: "brightness(1.05) saturate(1.08) sepia(0.08)", tint: "rgba(255, 224, 185, 0.12)" },
+      { id: "Pastel Dream",  css: "brightness(1.06) contrast(0.96) saturate(1.05)", tint: "rgba(244, 198, 218, 0.14)" },
+      { id: "Golden Hour",   css: "brightness(1.04) contrast(1.04) saturate(1.14)", tint: "rgba(247, 196, 122, 0.15)" },
+      { id: "Royal Sparkle", css: "brightness(1.03) contrast(1.06) saturate(1.10)", tint: "rgba(196, 168, 240, 0.12)" }
     ];
 
-    const HAIRSTYLES = [
-      { id: "Long Silky Waves",          desc: "long silky flowing waves" },
-      { id: "High Sleek Ponytail",       desc: "polished high sleek ponytail" },
-      { id: "Soft Braided Crown",        desc: "romantic soft braided crown updo with loose face-framing tendrils" },
-      { id: "Half-Up with Pearl Clips",  desc: "half-up half-down hair styled with delicate pearl hair clips" },
-      { id: "Voluminous Soft Curls",     desc: "voluminous bouncy soft curls" },
-      { id: "Chic Shoulder Bob",         desc: "chic glossy shoulder-length layered bob" }
+    // Instant Draggable Live Accessories (Crisp Inline SVG + Emoji)
+    const STICKERS = [
+      { id: "Tiara",           icon: "👑", defaultX: 50, defaultY: 16, size: 68 },
+      { id: "Floral Crown",    icon: "💐", defaultX: 50, defaultY: 18, size: 70 },
+      { id: "Heart Shades",    icon: "🕶️", defaultX: 50, defaultY: 36, size: 66 },
+      { id: "Butterfly Clips", icon: "🦋", defaultX: 30, defaultY: 22, size: 48 },
+      { id: "Cute Bow",        icon: "🎀", defaultX: 68, defaultY: 20, size: 54 },
+      { id: "Earrings",        icon: "💎", defaultX: 28, defaultY: 44, size: 36 },
+      { id: "Fairy Sparkles",  icon: "✨", defaultX: 76, defaultY: 32, size: 54 }
     ];
 
-    const HAIR_COLORS = [
-      { id: "Natural Black",  swatch: "#1c1817" },
-      { id: "Warm Chestnut",  swatch: "#5e3422" },
-      { id: "Soft Caramel",   swatch: "#9c6639" },
-      { id: "Rose Highlight", swatch: "#9e5466" }
+    // AI Makeover Catalogs (Kid-friendly, stylish & realistic)
+    const AI_OUTFITS = [
+      { id: "Royal Princess Gown",     desc: "elegant kid-friendly pastel lavender royal princess ballgown with delicate satin shimmer" },
+      { id: "Festive Silk Lehenga",    desc: "vibrant royal blue and gold festive silk pattu lehenga with delicate zari embroidery" },
+      { id: "Trendy Denim & Sneakers", desc: "stylish kids denim jacket over a pastel top with cute trendy styling" },
+      { id: "Pastel Party Frock",      desc: "adorable blush pink layered tulle pastel party frock" },
+      { id: "Fairy Sparkle Dress",     desc: "magical shimmering mint and gold fairy party dress with soft organza sleeves" },
+      { id: "Cozy Winter Sweater",     desc: "cozy luxury cream knit winter sweater with soft pastel scarf" }
     ];
 
-    const MAKEUPS = [
-      { id: "Natural Dewy Glow",          desc: "natural dewy fresh skin glow, soft nude-pink lips, subtle mascara", filter: "brightness(1.03) saturate(1.04)", tint: "rgba(255,244,230,0.06)" },
-      { id: "Soft Rose Pink Glam",        desc: "soft rose pink blush, rosy satin lipstick, delicate rose-gold eyeshadow", filter: "brightness(1.02) saturate(1.08)", tint: "rgba(232,158,172,0.09)" },
-      { id: "Golden Shimmer Party",       desc: "warm golden shimmer eyeshadow, luminous cheekbone highlighter, warm peach gloss", filter: "brightness(1.04) contrast(1.03) saturate(1.1)", tint: "rgba(245,204,132,0.10)" },
-      { id: "Peachy Fresh Blush",        desc: "fresh peachy coral blush, glossy peach lips, bright clean eyes", filter: "brightness(1.03) saturate(1.07)", tint: "rgba(244,174,142,0.09)" },
-      { id: "Royal Winged Liner & Berry", desc: "classic sleek winged eyeliner, rich berry satin lips, sculpted glow", filter: "contrast(1.05) saturate(1.08)", tint: "rgba(158,76,104,0.08)" }
+    const AI_HAIRSTYLES = [
+      { id: "Long Wavy",               desc: "long silky wavy hair" },
+      { id: "Cute Braids",             desc: "neat cute twin braids with tiny satin ribbons" },
+      { id: "High Ponytail with Ribbon", desc: "bouncy high ponytail tied with a matching pastel ribbon" },
+      { id: "Half-Up Bow",             desc: "half-up half-down hairstyle with a pretty satin bow" },
+      { id: "Twin Pigtails",           desc: "cheerful soft curly twin pigtails" },
+      { id: "Loose Curls",             desc: "soft voluminous loose curls" }
     ];
 
-    const ACCESSORIES = [
-      { id: "None",                       desc: "no extra headpiece or glasses" },
-      { id: "Sparkling Crystal Tiara",    desc: "a delicate sparkling crystal tiara resting gracefully in her hair" },
-      { id: "Pearl Drop Earrings",        desc: "elegant luminous pearl drop earrings" },
-      { id: "Chic Pastel Sunglasses",     desc: "chic translucent pastel rose sunglasses resting stylishly" },
-      { id: "Delicate Floral Wreath",     desc: "a delicate pastel floral hair wreath" },
-      { id: "Gold Pendant Necklace",      desc: "a fine layered gold pendant necklace" }
+    const AI_GLAM = [
+      { id: "Natural Look",            desc: "completely natural fresh kid-friendly look" },
+      { id: "Party Lip Gloss & Shimmer", desc: "subtle clear shiny party lip gloss and tiny fairy cheekbone shimmer" },
+      { id: "Rose Blush & Star Stickers", desc: "soft rosy cheeks with two tiny cute golden star face stickers" },
+      { id: "Tiara & Necklace",        desc: "a sparkling crystal princess tiara and delicate pearl necklace" },
+      { id: "Floral Hair Crown",       desc: "a fresh pastel rose and baby's-breath floral hair crown" },
+      { id: "Stylish Sunglasses",      desc: "cute pastel rose-tinted kids sunglasses resting stylishly" }
     ];
 
-    const SCENES = [
-      { id: "Sunlit Luxury Bedroom",  desc: "sunlit soft-focus luxury boutique bedroom with warm ivory curtains and champagne decor", bg: "radial-gradient(circle at 30% 20%, #fffaf4 0%, #f3e4d5 52%, #e4cdba 100%)" },
-      { id: "Royal Palace Balcony",   desc: "golden-hour royal palace stone balcony with soft architectural arches in bokeh", bg: "linear-gradient(180deg, #e7d1bc 0%, #f5e6d8 55%, #d6b698 100%)" },
-      { id: "Blooming Rose Garden",   desc: "sun-dappled blooming pastel rose garden with dreamy soft floral bokeh", bg: "linear-gradient(180deg, #f3dfe4 0%, #f9eff1 50%, #e1ece0 100%)" },
-      { id: "Cozy Parisian Cafe",     desc: "warm sunlit Parisian cafe terrace with soft golden bistro lights in the background", bg: "linear-gradient(180deg, #ead9c9 0%, #f6ece2 55%, #cfb7a1 100%)" },
-      { id: "Starry Rooftop Lounge",  desc: "twilight starry luxury rooftop terrace with warm glowing fairy lights in soft bokeh", bg: "linear-gradient(180deg, #2d233d 0%, #493452 55%, #23192e 100%)" }
+    const AI_SCENES = [
+      { id: "Royal Palace Balcony",    desc: "sunlit golden-hour royal palace balcony with soft architectural arches in dreamy bokeh" },
+      { id: "Magical Flower Garden",   desc: "sun-dappled blooming pastel flower garden with soft floating petals in bokeh" },
+      { id: "Cozy Pastel Bedroom",     desc: "bright cozy luxury pastel bedroom with fairy lights and warm curtains" },
+      { id: "Ice Cream Cafe",          desc: "cheerful pastel Parisian ice cream parlor cafe with soft warm bokeh" },
+      { id: "Starry Concert Stage",    desc: "magical twilight starry concert stage with warm golden fairy lights in bokeh" }
     ];
 
     const TREATS = [
-      { id: "Strawberry Cupcake", emoji: "🧁", reaction: "Mmm, this strawberry cupcake frosting is heavenly!" },
-      { id: "Mango Sorbet",       emoji: "🍨", reaction: "Ooh, chilled mango sorbet is so refreshing!" },
-      { id: "Chocolate Gelato",   emoji: "🍦", reaction: "Yum! Rich chocolate gelato is my favorite treat!" },
-      { id: "Fresh Mango Slices", emoji: "🥭", reaction: "Mmm, fresh sweet mango is the absolute best!" },
-      { id: "Berry Smoothie",     emoji: "🧋", reaction: "So fruity and delicious — thank you!" },
-      { id: "Rainbow Macaron",    emoji: "🍬", reaction: "Crunchy, sweet, and so pretty — I love macarons!" }
+      { id: "Cupcake",             emoji: "🧁", reaction: "Mmm! This sweet cupcake frosting is yummy!" },
+      { id: "Ice Cream Cone",      emoji: "🍦", reaction: "Ooh, chilly ice cream is the best treat ever!" },
+      { id: "Mango",               emoji: "🥭", reaction: "Yum! Fresh sweet mango is my absolute favorite!" },
+      { id: "Pizza Slice",         emoji: "🍕", reaction: "Cheesy pizza time! That tastes so good!" },
+      { id: "Chocolate Milkshake", emoji: "🥤", reaction: "Mmm, creamy chocolate milkshake! Thank you!" },
+      { id: "Lollipop",            emoji: "🍭", reaction: "Sweet rainbow lollipop! Yay!" }
     ];
 
     let state = {
-      outfit: OUTFITS[0].id,
-      hairstyle: HAIRSTYLES[0].id,
-      hairColor: HAIR_COLORS[0].id,
-      makeup: MAKEUPS[0].id,
-      accessory: ACCESSORIES[0].id,
-      scene: SCENES[0].id,
+      filter: "Original",
+      starryFrame: false,
+      outfit: AI_OUTFITS[0].id,
+      hairstyle: AI_HAIRSTYLES[0].id,
+      glam: AI_GLAM[0].id,
+      scene: AI_SCENES[0].id,
       selectedTreat: TREATS[0].id,
-      mood: 92,
-      energy: 86,
-      style: 90,
-      stars: 120,
+      mood: 94,
+      energy: 88,
+      stars: 150,
       muted: false
     };
 
-    let currentTab = "style";
-    let basePortrait = null;       // { data: base64, mimeType } - identity anchor!
-    let currentPortraitUrl = null; // data URL currently displayed
-    let lookbook = [];             // [{ id, url, label, config }]
+    let currentTab = "stickers";
+    let basePhoto = null;         // { data: base64, mimeType } - Bhanvi's anchor photo
+    let currentPhotoUrl = null;   // data URL currently displayed
+    let lookbook = [];            // [{ id, url, label }]
+    let placedStickers = [];      // [{ uid, id, icon, x, y, size }]
+    let selectedStickerUid = null;
     let isRendering = false;
-    let lastRenderFn = null;
 
     // Audio & Voice state
     let audioCtx = null;
@@ -426,9 +467,236 @@
     let speechTimer = null;
 
     // =========================================================================
-    // 2. GEMINI API HELPERS WITH EXPONENTIAL BACKOFF
+    // 2. PRIVATE LOCAL PHOTO UPLOAD, COMPRESSION & LOCALSTORAGE
     // =========================================================================
-    async function fetchWithBackoff(url, payload, maxRetries = 4) {
+    function triggerPhotoUpload() {
+      document.getElementById("photoUploadInput").click();
+    }
+
+    function handlePhotoUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      event.target.value = ""; // allow re-selecting same file
+
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        const img = new Image();
+        img.onload = function () {
+          // Client-side compression / resize (max 1024px) for smooth performance & localStorage fit
+          const MAX_DIM = 1024;
+          let w = img.width;
+          let h = img.height;
+          if (w > MAX_DIM || h > MAX_DIM) {
+            if (w > h) {
+              h = Math.round((h * MAX_DIM) / w);
+              w = MAX_DIM;
+            } else {
+              w = Math.round((w * MAX_DIM) / h);
+              h = MAX_DIM;
+            }
+          }
+          const canvas = document.createElement("canvas");
+          canvas.width = w;
+          canvas.height = h;
+          const ctx = canvas.getContext("2d");
+          ctx.drawImage(img, 0, 0, w, h);
+
+          const compressedDataUrl = canvas.toDataURL("image/jpeg", 0.88);
+          const base64 = compressedDataUrl.split(",")[1];
+          setBasePhoto({ data: base64, mimeType: "image/jpeg" }, "Bhanvi's Photo", true);
+          playSparkleChord();
+          speakBhanvi("Yay! I'm ready to play! Let's add sparkles, try fun treats, or play Copy Me!");
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function setBasePhoto(photoObj, label = "Bhanvi's Photo", persist = true) {
+      basePhoto = photoObj;
+      const dataUrl = `data:${photoObj.mimeType};base64,${photoObj.data}`;
+      if (persist) {
+        try {
+          localStorage.setItem(STORAGE_KEY_PHOTO, JSON.stringify(photoObj));
+        } catch (err) {
+          showToast("Photo loaded! (Too large for browser cache, kept in memory)");
+        }
+      }
+      showPortraitImage(dataUrl, label, true);
+      document.getElementById("topUploadLabel").textContent = "Change Photo";
+      renderPanel();
+    }
+
+    function removeSavedPhoto() {
+      try { localStorage.removeItem(STORAGE_KEY_PHOTO); } catch (e) {}
+      basePhoto = null;
+      currentPhotoUrl = null;
+      lookbook = [];
+      clearStickers();
+      document.getElementById("bhanviImg").classList.add("hidden");
+      document.getElementById("tapLayer").classList.add("hidden");
+      document.getElementById("welcomeOverlay").classList.remove("hidden");
+      document.getElementById("topUploadLabel").textContent = "Add Bhanvi's Photo";
+      renderLookbook();
+      renderPanel();
+      showToast("Photo removed from this device.");
+    }
+
+    function showPortraitImage(dataUrl, label, addToLookbook = true) {
+      currentPhotoUrl = dataUrl;
+      const imgEl = document.getElementById("bhanviImg");
+      imgEl.src = dataUrl;
+      imgEl.classList.remove("hidden");
+      document.getElementById("tapLayer").classList.remove("hidden");
+      document.getElementById("welcomeOverlay").classList.add("hidden");
+      bouncePortrait();
+
+      if (addToLookbook) {
+        // Avoid duplicate consecutive entries
+        if (!lookbook.length || lookbook[0].url !== dataUrl) {
+          lookbook.unshift({ id: Date.now(), url: dataUrl, label: label || "Studio Look" });
+          if (lookbook.length > 12) lookbook.pop();
+        }
+        renderLookbook();
+      }
+    }
+
+    function renderLookbook() {
+      const strip = document.getElementById("lookbookStrip");
+      if (!lookbook.length) {
+        strip.innerHTML = `<span class="text-[11px] text-[#8c675b]/80 italic">Upload Bhanvi's photo or generate a look to start...</span>`;
+        return;
+      }
+      strip.innerHTML = lookbook.map((item, idx) => `
+        <button onclick="selectLookbook(${idx})" title="${item.label}" class="studio-btn relative w-11 h-14 rounded-xl overflow-hidden shrink-0 border-2 ${item.url === currentPhotoUrl ? 'border-[#a26352] scale-105' : 'border-white/85'} shadow-sm">
+          <img src="${item.url}" alt="${item.label}" class="w-full h-full object-cover object-top" />
+        </button>
+      `).join("");
+    }
+
+    function selectLookbook(idx) {
+      const item = lookbook[idx];
+      if (!item) return;
+      showPortraitImage(item.url, item.label, false);
+      renderLookbook();
+      playChime(660, 0.12);
+      showToast(`Switched to: ${item.label}`);
+    }
+
+    // =========================================================================
+    // 3. INSTANT LIVE ACCESSORIES (DRAG & RESIZE) & LIGHTING FILTERS
+    // =========================================================================
+    function applyLightingFilter(filterId) {
+      state.filter = filterId;
+      const f = LIGHTING_FILTERS.find(x => x.id === filterId) || LIGHTING_FILTERS[0];
+      document.getElementById("bhanviImg").style.filter = f.css;
+      document.getElementById("liveTintOverlay").style.background = f.tint;
+      playChime(620, 0.09);
+      renderPanel();
+    }
+
+    function toggleStarryFrame() {
+      state.starryFrame = !state.starryFrame;
+      document.getElementById("starryFrameOverlay").classList.toggle("hidden", !state.starryFrame);
+      playChime(740, 0.12);
+      renderPanel();
+    }
+
+    function addSticker(stickerId) {
+      if (!currentPhotoUrl) {
+        showToast("Add Bhanvi's photo first to place accessories!");
+        return;
+      }
+      const def = STICKERS.find(s => s.id === stickerId);
+      if (!def) return;
+      const uid = "st_" + Date.now() + "_" + Math.floor(Math.random() * 999);
+      placedStickers.push({
+        uid,
+        id: def.id,
+        icon: def.icon,
+        x: def.defaultX + (Math.random() * 6 - 3),
+        y: def.defaultY + (Math.random() * 4 - 2),
+        size: def.size
+      });
+      selectedStickerUid = uid;
+      renderStickers();
+      renderPanel();
+      playChime(690, 0.1);
+      updateMeters(2, 0, 5);
+    }
+
+    function resizeSelectedSticker(delta) {
+      const st = placedStickers.find(s => s.uid === selectedStickerUid);
+      if (!st) return;
+      st.size = Math.max(24, Math.min(140, st.size + delta));
+      renderStickers();
+    }
+
+    function removeSelectedSticker() {
+      if (!selectedStickerUid) return;
+      placedStickers = placedStickers.filter(s => s.uid !== selectedStickerUid);
+      selectedStickerUid = placedStickers.length ? placedStickers[placedStickers.length - 1].uid : null;
+      renderStickers();
+      renderPanel();
+    }
+
+    function clearStickers() {
+      placedStickers = [];
+      selectedStickerUid = null;
+      state.starryFrame = false;
+      document.getElementById("starryFrameOverlay").classList.add("hidden");
+      renderStickers();
+      renderPanel();
+    }
+
+    function renderStickers() {
+      const layer = document.getElementById("stickerLayer");
+      layer.innerHTML = "";
+      placedStickers.forEach(st => {
+        const el = document.createElement("div");
+        el.className = "placed-sticker pointer-events-auto" + (st.uid === selectedStickerUid ? " selected" : "");
+        el.style.left = st.x + "%";
+        el.style.top = st.y + "%";
+        el.style.fontSize = st.size + "px";
+        el.style.lineHeight = "1";
+        el.textContent = st.icon;
+
+        // Pointer drag (works cleanly for both mouse and touch)
+        el.addEventListener("pointerdown", e => {
+          e.stopPropagation();
+          selectedStickerUid = st.uid;
+          renderStickers();
+          renderPanel();
+
+          const frameRect = document.getElementById("portraitFrame").getBoundingClientRect();
+          const onMove = moveEv => {
+            const nx = ((moveEv.clientX - frameRect.left) / frameRect.width) * 100;
+            const ny = ((moveEv.clientY - frameRect.top) / frameRect.height) * 100;
+            st.x = Math.max(5, Math.min(95, nx));
+            st.y = Math.max(5, Math.min(95, ny));
+            const liveEl = layer.querySelector(`[data-uid="${st.uid}"]`);
+            if (liveEl) {
+              liveEl.style.left = st.x + "%";
+              liveEl.style.top = st.y + "%";
+            }
+          };
+          const onUp = () => {
+            window.removeEventListener("pointermove", onMove);
+            window.removeEventListener("pointerup", onUp);
+          };
+          window.addEventListener("pointermove", onMove);
+          window.addEventListener("pointerup", onUp);
+        });
+
+        el.setAttribute("data-uid", st.uid);
+        layer.appendChild(el);
+      });
+    }
+
+    // =========================================================================
+    // 4. GEMINI API: AI STUDIO MAKEOVER, FALLBACK MODEL & SMART CHAT
+    // =========================================================================
+    async function fetchWithBackoff(url, payload, maxRetries = 3) {
       let delay = 1000;
       for (let attempt = 0; attempt < maxRetries; attempt++) {
         try {
@@ -445,8 +713,7 @@
               continue;
             }
           }
-          const errText = await res.text();
-          throw new Error(`API ${res.status}: ${errText}`);
+          throw new Error(`API ${res.status}`);
         } catch (err) {
           if (attempt < maxRetries - 1) {
             await new Promise(r => setTimeout(r, delay));
@@ -458,261 +725,147 @@
       }
     }
 
-    // Generate Maya's initial photorealistic anchor portrait
-    async function generateInitialPortrait() {
-      const prompt = [
-        "Photorealistic DSLR studio portrait photography of Maya, a warm, friendly, joyful 21-year-old South Asian young woman with natural beauty, realistic skin texture, expressive sparkling dark eyes, soft warm genuine smile, looking directly into the camera.",
-        "Waist-up centered portrait framing, natural soft studio lighting, shallow depth of field.",
-        "She has long silky wavy natural black hair, natural dewy glow makeup, wearing a chic modest pastel lavender flowing dress, inside a sunlit soft-focus luxury boutique bedroom with warm ivory curtains.",
-        "Ultra-realistic photography, 85mm lens, sharp focus on eyes, wholesome editorial fashion quality, no text, no watermark."
+    function setRenderLoading(active, msg = "Styling Bhanvi's look...") {
+      isRendering = active;
+      const ov = document.getElementById("renderOverlay");
+      document.getElementById("renderStatus").textContent = msg;
+      if (active) {
+        ov.classList.remove("hidden");
+        requestAnimationFrame(() => ov.classList.remove("opacity-0", "pointer-events-none"));
+      } else {
+        ov.classList.add("opacity-0", "pointer-events-none");
+        setTimeout(() => ov.classList.add("hidden"), 300);
+      }
+    }
+
+    async function generateStudioModel() {
+      if (isRendering) return;
+      setRenderLoading(true, "Creating studio model...");
+      try {
+        const prompt = "Photorealistic DSLR studio portrait of a cheerful, joyful 6-year-old South Asian girl with a warm natural smile, wearing a cute pastel lavender party frock, inside a sunlit luxury pastel bedroom, 85mm lens, wholesome family portrait photography, no text, no watermark.";
+        const payload = {
+          contents: [{ role: "user", parts: [{ text: prompt }] }],
+          generationConfig: { responseModalities: ["IMAGE"], imageConfig: { aspectRatio: "3:4" } }
+        };
+        const url = `https://generativelanguage.googleapis.com/v1beta/models/${IMAGE_MODEL}:generateContent?key=${apiKey}`;
+        const result = await fetchWithBackoff(url, payload);
+        const part = result?.candidates?.[0]?.content?.parts?.find(p => p.inlineData);
+        if (!part?.inlineData?.data) throw new Error("No image");
+        setBasePhoto({ data: part.inlineData.data, mimeType: part.inlineData.mimeType || "image/png" }, "Studio Model", false);
+        setRenderLoading(false);
+        playSparkleChord();
+        speakBhanvi("Hi! I'm ready to play! You can also upload Bhanvi's real photo anytime!");
+      } catch (err) {
+        setRenderLoading(false);
+        showToast("AI preview needs Canvas runtime — upload Bhanvi's real photo to play offline!");
+      }
+    }
+
+    async function applyAIMakeover() {
+      if (isRendering) return;
+      if (!basePhoto) {
+        showToast("Please add Bhanvi's photo first!");
+        return;
+      }
+      const o = AI_OUTFITS.find(x => x.id === state.outfit) || AI_OUTFITS[0];
+      const h = AI_HAIRSTYLES.find(x => x.id === state.hairstyle) || AI_HAIRSTYLES[0];
+      const g = AI_GLAM.find(x => x.id === state.glam) || AI_GLAM[0];
+      const s = AI_SCENES.find(x => x.id === state.scene) || AI_SCENES[0];
+
+      const instruction = [
+        "Edit this photo while strictly preserving the EXACT same child's face, natural identity, joyful smile, and age-appropriate wholesome appearance.",
+        `Realistically style her in: Outfit: ${o.desc}. Hairstyle: ${h.desc}. Accessories & Glam: ${g.desc}. Background scene: ${s.desc}.`,
+        "Photorealistic 85mm DSLR studio photography, natural lighting, sharp focus on eyes, no text, no watermark."
       ].join(" ");
 
-      const payload = {
-        contents: [{ role: "user", parts: [{ text: prompt }] }],
-        generationConfig: {
-          responseModalities: ["IMAGE"],
-          imageConfig: { aspectRatio: "3:4" }
-        }
-      };
-
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/${IMAGE_MODEL}:generateContent?key=${apiKey}`;
-      const result = await fetchWithBackoff(url, payload);
-      const part = result?.candidates?.[0]?.content?.parts?.find(p => p.inlineData);
-      if (!part?.inlineData?.data) throw new Error("No image returned from Gemini.");
-      return {
-        data: part.inlineData.data,
-        mimeType: part.inlineData.mimeType || "image/png"
-      };
-    }
-
-    // Identity-preserving Image-to-Image makeover using Maya's anchor portrait
-    async function editMayaPortrait(customInstruction) {
-      if (!basePortrait) {
-        basePortrait = await generateInitialPortrait();
+      setRenderLoading(true, "Creating AI Makeover...");
+      playChime(540, 0.12);
+      try {
+        const payload = {
+          contents: [{
+            role: "user",
+            parts: [
+              { text: instruction },
+              { inlineData: { mimeType: basePhoto.mimeType, data: basePhoto.data } }
+            ]
+          }],
+          generationConfig: { responseModalities: ["IMAGE"], imageConfig: { aspectRatio: "3:4" } }
+        };
+        const url = `https://generativelanguage.googleapis.com/v1beta/models/${IMAGE_MODEL}:generateContent?key=${apiKey}`;
+        const result = await fetchWithBackoff(url, payload);
+        const part = result?.candidates?.[0]?.content?.parts?.find(p => p.inlineData);
+        if (!part?.inlineData?.data) throw new Error("No image");
+        const dataUrl = `data:${part.inlineData.mimeType || "image/png"};base64,${part.inlineData.data}`;
+        showPortraitImage(dataUrl, state.outfit, true);
+        setRenderLoading(false);
+        playSparkleChord();
+        spawnBadges(["✨", "💖", "+15 ⭐"], 4);
+        updateMeters(6, 0, 15);
+        speakBhanvi("Ooh, wow! I love this new look! You are the best stylist!");
+      } catch (err) {
+        setRenderLoading(false);
+        showToast("AI Makeover isn't available here — use instant Stickers & Filters anytime!");
       }
-      const payload = {
-        contents: [{
-          role: "user",
-          parts: [
-            { text: customInstruction },
-            { inlineData: { mimeType: basePortrait.mimeType, data: basePortrait.data } }
-          ]
-        }],
-        generationConfig: {
-          responseModalities: ["IMAGE"],
-          imageConfig: { aspectRatio: "3:4" }
-        }
-      };
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/${IMAGE_MODEL}:generateContent?key=${apiKey}`;
-      const result = await fetchWithBackoff(url, payload);
-      const part = result?.candidates?.[0]?.content?.parts?.find(p => p.inlineData);
-      if (!part?.inlineData?.data) throw new Error("No edited image returned.");
-      return {
-        data: part.inlineData.data,
-        mimeType: part.inlineData.mimeType || "image/png"
-      };
     }
 
-    // Gemini Text Chat for "Talk to Maya"
-    async function askMayaAI(userMessage) {
-      const systemPrompt = `You are Maya, a warm, cheerful, playful 21-year-old fashion stylist and friendly big-sister companion talking to a 6-year-old girl.
-Current look: ${state.outfit}, ${state.hairstyle} (${state.hairColor}), ${state.makeup}, ${state.accessory}, in ${state.scene}.
-Reply in 1 to 2 short, joyful, wholesome, easy-to-understand sentences. No emojis in the text (so speech synthesis reads cleanly).`;
+    async function holdTreatAIPhoto() {
+      if (isRendering) return;
+      if (!basePhoto) {
+        showToast("Add Bhanvi's photo first!");
+        return;
+      }
+      const treat = TREATS.find(t => t.id === state.selectedTreat) || TREATS[0];
+      const instruction = `Edit this photo while strictly preserving the EXACT same child's face, natural identity, and happy smile. Show her cheerfully holding a realistic delicious ${treat.id} near chest level. Photorealistic 85mm DSLR photography, wholesome and joyful, no text, no watermark.`;
 
+      setRenderLoading(true, `Snapping ${treat.id} photo...`);
+      try {
+        const payload = {
+          contents: [{
+            role: "user",
+            parts: [
+              { text: instruction },
+              { inlineData: { mimeType: basePhoto.mimeType, data: basePhoto.data } }
+            ]
+          }],
+          generationConfig: { responseModalities: ["IMAGE"], imageConfig: { aspectRatio: "3:4" } }
+        };
+        const url = `https://generativelanguage.googleapis.com/v1beta/models/${IMAGE_MODEL}:generateContent?key=${apiKey}`;
+        const result = await fetchWithBackoff(url, payload);
+        const part = result?.candidates?.[0]?.content?.parts?.find(p => p.inlineData);
+        if (!part?.inlineData?.data) throw new Error("No image");
+        const dataUrl = `data:${part.inlineData.mimeType || "image/png"};base64,${part.inlineData.data}`;
+        showPortraitImage(dataUrl, `With ${treat.id}`, true);
+        setRenderLoading(false);
+        playSparkleChord();
+        speakBhanvi(treat.reaction);
+      } catch (err) {
+        setRenderLoading(false);
+        showToast("AI photo isn't available here — tap any treat to feed Bhanvi right now!");
+      }
+    }
+
+    async function askAIChat(userMsg) {
+      const systemPrompt = "You are a cheerful, playful, kind magical studio buddy talking to a 6-year-old girl named Bhanvi. Reply in 1 to 2 short, joyful, kid-friendly sentences. No emojis.";
       const payload = {
-        contents: [{ parts: [{ text: userMessage }] }],
+        contents: [{ parts: [{ text: userMsg }] }],
         systemInstruction: { parts: [{ text: systemPrompt }] }
       };
       const url = `https://generativelanguage.googleapis.com/v1beta/models/${TEXT_MODEL}:generateContent?key=${apiKey}`;
-      const result = await fetchWithBackoff(url, payload);
+      const result = await fetchWithBackoff(url, payload, 2);
       const text = result?.candidates?.[0]?.content?.parts?.[0]?.text;
-      if (!text) throw new Error("Empty reply");
+      if (!text) throw new Error("Empty");
       return text.trim();
     }
 
     // =========================================================================
-    // 3. PORTRAIT RENDERING, LOADING UI & LOOKBOOK CACHING
+    // 5. LIVING PORTRAIT INTERACTION, PARALLAX, AUDIO & VOICE ECHO
     // =========================================================================
-    function setRenderLoading(active, text = "Styling Maya's new look...") {
-      isRendering = active;
-      const ov = document.getElementById("renderOverlay");
-      const errOv = document.getElementById("errorOverlay");
-      document.getElementById("renderStatus").textContent = text;
-      if (active) {
-        errOv.classList.add("hidden");
-        ov.classList.remove("opacity-0", "pointer-events-none");
-      } else {
-        ov.classList.add("opacity-0", "pointer-events-none");
-      }
-      const tBtn = document.getElementById("transformBtn");
-      const sBtn = document.getElementById("surpriseBtn");
-      if (tBtn) tBtn.disabled = active;
-      if (sBtn) sBtn.disabled = active;
-    }
-
-    function showRenderError(msg) {
-      isRendering = false;
-      document.getElementById("renderOverlay").classList.add("opacity-0", "pointer-events-none");
-      document.getElementById("errorMessage").textContent = msg || "Maya's studio camera needed a quick moment. Tap Try Again!";
-      document.getElementById("errorOverlay").classList.remove("hidden");
-    }
-
-    function retryLastRender() {
-      if (typeof lastRenderFn === "function") lastRenderFn();
-    }
-
-    function displayPortrait(imgObj, label, saveToLookbook = true) {
-      const dataUrl = `data:${imgObj.mimeType};base64,${imgObj.data}`;
-      currentPortraitUrl = dataUrl;
-      const imgEl = document.getElementById("mayaImg");
-      imgEl.src = dataUrl;
-      imgEl.classList.remove("opacity-0");
-      bouncePortrait();
-
-      if (saveToLookbook) {
-        lookbook.unshift({
-          id: Date.now(),
-          url: dataUrl,
-          label: label || state.outfit,
-          config: { ...state }
-        });
-        if (lookbook.length > 12) lookbook.pop();
-        renderLookbook();
-      }
-    }
-
-    function renderLookbook() {
-      const strip = document.getElementById("lookbookStrip");
-      if (!lookbook.length) return;
-      strip.innerHTML = lookbook.map((item, idx) => `
-        <button onclick="selectLookbook(${idx})" title="${item.label}" class="studio-btn relative w-11 h-14 rounded-xl overflow-hidden shrink-0 border-2 ${item.url === currentPortraitUrl ? 'border-[#a36453] scale-105' : 'border-white/80'} shadow-sm">
-          <img src="${item.url}" alt="${item.label}" class="w-full h-full object-cover object-top" />
-        </button>
-      `).join("");
-    }
-
-    function selectLookbook(idx) {
-      const item = lookbook[idx];
-      if (!item) return;
-      currentPortraitUrl = item.url;
-      document.getElementById("mayaImg").src = item.url;
-      if (item.config) {
-        state = { ...state, ...item.config };
-        applyLiveVisualFilters();
-        renderPanel();
-      }
-      playChime(660, 0.12);
-      bouncePortrait();
-      renderLookbook();
-      showToast(`Switched to: ${item.label}`);
-    }
-
-    async function bootStudio() {
-      lastRenderFn = bootStudio;
-      setRenderLoading(true, "Welcoming Maya to the studio...");
-      try {
-        const imgObj = await generateInitialPortrait();
-        basePortrait = imgObj;
-        displayPortrait(imgObj, "Signature Lavender Look", true);
-        setRenderLoading(false);
-        playChime(587, 0.16);
-        setTimeout(() => speakMaya("Hi! I'm Maya. Let's dress up, try fun treats, or chat together!"), 400);
-      } catch (err) {
-        showRenderError("Couldn't connect to Maya's studio camera right now. Tap below to try again!");
-      }
-    }
-
-    async function applyMakeover(customLabel = null) {
-      if (isRendering) return;
-      lastRenderFn = () => applyMakeover(customLabel);
-
-      const o = OUTFITS.find(x => x.id === state.outfit) || OUTFITS[0];
-      const h = HAIRSTYLES.find(x => x.id === state.hairstyle) || HAIRSTYLES[0];
-      const m = MAKEUPS.find(x => x.id === state.makeup) || MAKEUPS[0];
-      const a = ACCESSORIES.find(x => x.id === state.accessory) || ACCESSORIES[0];
-      const s = SCENES.find(x => x.id === state.scene) || SCENES[0];
-
-      const instruction = [
-        "Edit this portrait of Maya while keeping the EXACT same woman's face, facial identity, warm joyful smile, sparkling dark eyes, waist-up centered camera framing, and photorealistic DSLR studio photography quality.",
-        `Change ONLY her styling and environment to: Outfit: ${o.desc}. Hairstyle: ${h.desc} in ${state.hairColor} hair color. Makeup: ${m.desc}. Accessories: ${a.desc}. Background scene: ${s.desc}.`,
-        "Keep it wholesome, natural, ultra-realistic 85mm DSLR photography, no text, no watermark."
-      ].join(" ");
-
-      setRenderLoading(true, "Styling Maya's new look...");
-      playChime(520, 0.12);
-      try {
-        const imgObj = await editMayaPortrait(instruction);
-        displayPortrait(imgObj, customLabel || state.outfit, true);
-        setRenderLoading(false);
-        playSparkleChord();
-        spawnBadges(["✨", "💖", "+15 ⭐"], 4);
-        updateMeters(5, 0, 8, 15);
-        speakMaya("Ooh, I love this new look! You are such an amazing stylist!");
-      } catch (err) {
-        showRenderError("That makeover took a little too long. Let's try again!");
-      }
-    }
-
-    async function surpriseMakeover() {
-      if (isRendering) return;
-      const pick = arr => arr[Math.floor(Math.random() * arr.length)];
-      state.outfit = pick(OUTFITS).id;
-      state.hairstyle = pick(HAIRSTYLES).id;
-      state.hairColor = pick(HAIR_COLORS).id;
-      state.makeup = pick(MAKEUPS).id;
-      state.accessory = pick(ACCESSORIES).id;
-      state.scene = pick(SCENES).id;
-      applyLiveVisualFilters();
-      renderPanel();
-      await applyMakeover("Surprise Makeover");
-    }
-
-    async function holdTreatPhoto() {
-      if (isRendering) return;
-      const treat = TREATS.find(t => t.id === state.selectedTreat) || TREATS[0];
-      lastRenderFn = holdTreatPhoto;
-
-      const o = OUTFITS.find(x => x.id === state.outfit) || OUTFITS[0];
-      const s = SCENES.find(x => x.id === state.scene) || SCENES[0];
-      const instruction = [
-        "Edit this portrait of Maya while keeping the EXACT same woman's face, facial identity, warm delighted smile, waist-up centered framing, and photorealistic DSLR photography quality.",
-        `She is wearing ${o.desc}, in ${s.desc}, happily holding a delicious realistic ${treat.id} near chest level while smiling warmly at the camera.`,
-        "Ultra-realistic 85mm DSLR photography, natural hands, wholesome and joyful, no text, no watermark."
-      ].join(" ");
-
-      setRenderLoading(true, `Snapping Maya with ${treat.id}...`);
-      playChime(600, 0.12);
-      try {
-        const imgObj = await editMayaPortrait(instruction);
-        displayPortrait(imgObj, `With ${treat.id}`, true);
-        setRenderLoading(false);
-        playSparkleChord();
-        spawnBadges([treat.emoji, "📸", "+10 ⭐"], 4);
-        updateMeters(6, 10, 2, 10);
-        speakMaya(treat.reaction);
-      } catch (err) {
-        showRenderError("Couldn't snap the treat photo just now. Tap Try Again!");
-      }
-    }
-
-    // =========================================================================
-    // 4. REAL-TIME VISUAL FILTERS, PARALLAX & DIRECT TOUCH PLAY
-    // =========================================================================
-    function applyLiveVisualFilters() {
-      const m = MAKEUPS.find(x => x.id === state.makeup) || MAKEUPS[0];
-      const s = SCENES.find(x => x.id === state.scene) || SCENES[0];
-      document.getElementById("mayaImg").style.filter = m.filter;
-      document.getElementById("liveTintOverlay").style.background = m.tint;
-      document.body.style.background = s.bg;
-    }
-
-    // Subtle 3D Parallax following mouse or touch
     function handleParallax(clientX, clientY) {
       const wrap = document.getElementById("parallaxWrap");
       if (!wrap) return;
       const nx = (clientX / window.innerWidth - 0.5) * 2;
       const ny = (clientY / window.innerHeight - 0.5) * 2;
-      wrap.style.transform = `perspective(900px) rotateY(${nx * 4.5}deg) rotateX(${-ny * 3.5}deg) translate3d(${nx * 4}px, ${ny * 3}px, 0)`;
+      wrap.style.transform = `perspective(900px) rotateY(${nx * 4}deg) rotateX(${-ny * 3}deg) translate3d(${nx * 3}px, ${ny * 2}px, 0)`;
     }
     window.addEventListener("mousemove", e => handleParallax(e.clientX, e.clientY));
     window.addEventListener("touchmove", e => {
@@ -726,20 +879,20 @@ Reply in 1 to 2 short, joyful, wholesome, easy-to-understand sentences. No emoji
       frame.classList.add("portrait-bounce");
     }
 
-    function tapMaya(zone, ev) {
-      if (isRendering) return;
+    function tapPortrait(ev) {
+      selectedStickerUid = null;
+      renderStickers();
       bouncePortrait();
-      const reactions = {
-        hair:     { lines: ["Haha, careful, I just styled my hair!", "Ooh, my hair feels so silky!"], icons: ["✨", "💫", "💖"] },
-        cheek:    { lines: ["Haha, that tickles!", "Aww, you're so sweet!"], icons: ["💖", "🌸", "😊"] },
-        shoulder: { lines: ["You're such a great stylist!", "Ooh, I love this look!"], icons: ["✨", "⭐", "💖"] }
-      };
-      const pack = reactions[zone] || reactions.cheek;
-      const line = pack.lines[Math.floor(Math.random() * pack.lines.length)];
+      const lines = [
+        "Haha, that tickles!",
+        "Yay! Let's add more sparkles!",
+        "You are a superstar stylist!",
+        "Hehe, tap Copy Me and say something silly!"
+      ];
       playSoftGiggle();
-      spawnBadges(pack.icons, 4, ev?.clientX, ev?.clientY);
-      updateMeters(3, 0, 1, 2);
-      speakMaya(line);
+      spawnBadges(["💖", "✨", "⭐"], 4, ev?.clientX, ev?.clientY);
+      updateMeters(3, 0, 2);
+      speakBhanvi(lines[Math.floor(Math.random() * lines.length)]);
     }
 
     function spawnBadges(symbols, count = 4, x = null, y = null) {
@@ -747,7 +900,7 @@ Reply in 1 to 2 short, joyful, wholesome, easy-to-understand sentences. No emoji
       const rect = stage.getBoundingClientRect();
       for (let i = 0; i < count; i++) {
         const el = document.createElement("div");
-        el.className = "float-badge font-bold text-sm sm:text-base text-[#a36453] drop-shadow";
+        el.className = "float-badge font-bold text-sm sm:text-base text-[#a26352] drop-shadow";
         el.textContent = symbols[i % symbols.length];
         const px = x ? (x - rect.left + (Math.random() * 60 - 30)) : (rect.width * (0.36 + Math.random() * 0.28));
         const py = y ? (y - rect.top + (Math.random() * 30 - 15)) : (rect.height * (0.30 + Math.random() * 0.24));
@@ -759,9 +912,6 @@ Reply in 1 to 2 short, joyful, wholesome, easy-to-understand sentences. No emoji
       }
     }
 
-    // =========================================================================
-    // 5. WEB AUDIO SYNTHESIS, SPEECH & TALKING TOM-STYLE VOICE ECHO
-    // =========================================================================
     function getAudioCtx() {
       if (!audioCtx) {
         const Ctx = window.AudioContext || window.webkitAudioContext;
@@ -789,30 +939,25 @@ Reply in 1 to 2 short, joyful, wholesome, easy-to-understand sentences. No emoji
     }
 
     function playSparkleChord() {
-      [523, 659, 784, 1046].forEach((f, i) => setTimeout(() => playChime(f, 0.16, "sine", f * 1.04), i * 70));
+      [523, 659, 784, 1046].forEach((f, i) => setTimeout(() => playChime(f, 0.16, "sine", f * 1.04), i * 65));
     }
 
     function playSoftGiggle() {
-      [580, 680, 760].forEach((f, i) => setTimeout(() => playChime(f, 0.09, "sine", f * 1.1), i * 85));
+      [600, 720, 820].forEach((f, i) => setTimeout(() => playChime(f, 0.09, "sine", f * 1.1), i * 80));
     }
 
     function playYumSound() {
-      [280, 220, 320].forEach((f, i) => setTimeout(() => playChime(f, 0.09, "triangle", 170), i * 130));
+      [290, 230, 330].forEach((f, i) => setTimeout(() => playChime(f, 0.09, "triangle", 170), i * 125));
     }
 
     function setSpeakingVisual(active) {
       const frame = document.getElementById("portraitFrame");
       const rings = document.getElementById("audioRings");
-      if (active) {
-        frame.classList.add("speaking-glow");
-        rings.classList.remove("hidden");
-      } else {
-        frame.classList.remove("speaking-glow");
-        rings.classList.add("hidden");
-      }
+      frame.classList.toggle("speaking-glow", active);
+      rings.classList.toggle("hidden", !active);
     }
 
-    function showBubble(text, ms = 3600) {
+    function showBubble(text, ms = 3400) {
       const b = document.getElementById("speechBubble");
       document.getElementById("speechText").textContent = text;
       b.classList.remove("opacity-0", "translate-y-1");
@@ -824,28 +969,28 @@ Reply in 1 to 2 short, joyful, wholesome, easy-to-understand sentences. No emoji
       }, ms);
     }
 
-    function speakMaya(text) {
-      showBubble(text, Math.max(2800, text.length * 72));
+    function speakBhanvi(text) {
+      showBubble(text, Math.max(2600, text.length * 70));
       setSpeakingVisual(true);
       if (!state.muted && "speechSynthesis" in window) {
         try {
           window.speechSynthesis.cancel();
           const u = new SpeechSynthesisUtterance(text);
           const voices = window.speechSynthesis.getVoices();
-          const warmFemale = voices.find(v => /samantha|aria|jenny|victoria|google uk english female|zira|female/i.test(v.name));
-          if (warmFemale) u.voice = warmFemale;
-          u.pitch = 1.12;
-          u.rate = 1.01;
+          const friendlyVoice = voices.find(v => /samantha|aria|jenny|victoria|google uk english female|zira|female/i.test(v.name));
+          if (friendlyVoice) u.voice = friendlyVoice;
+          u.pitch = 1.24; // Playful cheerful pitch
+          u.rate = 1.03;
           u.onend = () => setSpeakingVisual(false);
           u.onerror = () => setSpeakingVisual(false);
           window.speechSynthesis.speak(u);
           return;
         } catch (e) {}
       }
-      setTimeout(() => setSpeakingVisual(false), Math.min(3000, text.length * 65));
+      setTimeout(() => setSpeakingVisual(false), Math.min(2800, text.length * 65));
     }
 
-    // Talking Tom-Style "Copy Me" Voice Echo Mode (1.26x playbackRate)
+    // Talking Tom-Style "Copy Me" Echo Mic (1.28x playful pitch)
     async function toggleVoiceEcho() {
       const icon = document.getElementById("echoIcon");
       const label = document.getElementById("echoLabel");
@@ -888,8 +1033,8 @@ Reply in 1 to 2 short, joyful, wholesome, easy-to-understand sentences. No emoji
         icon.textContent = "⏹️";
         label.textContent = "Stop";
         setSpeakingVisual(true);
-        showBubble("I'm listening! Say something fun, then tap Stop.", 6500);
-        playChime(540, 0.12);
+        showBubble("Listening! Say something fun, then tap Stop!", 6500);
+        playChime(560, 0.12);
 
         setTimeout(() => {
           if (isEchoRecording && mediaRecorder && mediaRecorder.state === "recording") {
@@ -907,67 +1052,44 @@ Reply in 1 to 2 short, joyful, wholesome, easy-to-understand sentences. No emoji
       const ctx = getAudioCtx();
       if (!ctx || state.muted) {
         setSpeakingVisual(false);
-        speakMaya("I heard you! That sounded so fun!");
+        speakBhanvi("Haha, I heard you! That was so fun!");
         return;
       }
       try {
         const buf = await ctx.decodeAudioData(await blob.arrayBuffer());
         const src = ctx.createBufferSource();
         src.buffer = buf;
-        src.playbackRate.value = 1.26; // Playful Talking Tom-style pitch
+        src.playbackRate.value = 1.28; // Talking Tom-style playful pitch
         src.connect(ctx.destination);
         bouncePortrait();
         setSpeakingVisual(true);
-        showBubble("Copying you! ✨", Math.max(1800, (buf.duration / 1.26) * 1000));
+        showBubble("Copying you! ✨", Math.max(1800, (buf.duration / 1.28) * 1000));
         src.onended = () => setSpeakingVisual(false);
         src.start(0);
-        updateMeters(4, 0, 0, 5);
+        updateMeters(4, 0, 5);
       } catch (e) {
         setSpeakingVisual(false);
-        speakMaya("Haha, that sounded awesome!");
+        speakBhanvi("Haha, that sounded awesome!");
       }
     }
 
-    // Smart AI Chat + Optional SpeechRecognition
     async function sendChatPrompt(text) {
       const q = (text || "").trim();
       if (!q) return;
-      showBubble("Thinking...", 4000);
       try {
-        const reply = await askMayaAI(q);
+        const reply = await askAIChat(q);
         bouncePortrait();
-        speakMaya(reply);
-        updateMeters(3, 0, 0, 3);
+        speakBhanvi(reply);
       } catch (err) {
-        speakMaya("You are so fun to talk to! What should we style next?");
+        // Offline / GitHub Pages cheerful fallback
+        bouncePortrait();
+        speakBhanvi("Yay! You are so much fun to play with! Let's try a shiny tiara or a yummy treat!");
       }
-    }
-
-    function startVoiceChat() {
-      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-      if (!SR) {
-        showToast("Voice typing isn't supported in this browser — type a message below!");
-        return;
-      }
-      const rec = new SR();
-      rec.lang = "en-US";
-      rec.interimResults = false;
-      showBubble("Listening to your question...", 5000);
-      setSpeakingVisual(true);
-      rec.onresult = e => {
-        const transcript = e.results?.[0]?.[0]?.transcript;
-        setSpeakingVisual(false);
-        if (transcript) sendChatPrompt(transcript);
-      };
-      rec.onerror = () => {
-        setSpeakingVisual(false);
-        showToast("Couldn't hear that — try tapping a quick chat button!");
-      };
-      rec.start();
+      updateMeters(3, 0, 3);
     }
 
     // =========================================================================
-    // 6. INTERACTIVE FEEDING ROOM (CLICK OR DRAG-AND-DROP)
+    // 6. INTERACTIVE FEEDING & TREATS ROOM
     // =========================================================================
     function feedTreat(treatId, startX = null, startY = null) {
       const treat = TREATS.find(t => t.id === treatId) || TREATS[0];
@@ -976,7 +1098,7 @@ Reply in 1 to 2 short, joyful, wholesome, easy-to-understand sentences. No emoji
 
       const frameRect = document.getElementById("portraitFrame").getBoundingClientRect();
       const targetX = frameRect.left + frameRect.width * 0.5;
-      const targetY = frameRect.top + frameRect.height * 0.42;
+      const targetY = frameRect.top + frameRect.height * 0.44;
       const sx = ((startX ?? window.innerWidth * 0.75) - targetX) + "px";
       const sy = ((startY ?? window.innerHeight * 0.75) - targetY) + "px";
 
@@ -994,8 +1116,8 @@ Reply in 1 to 2 short, joyful, wholesome, easy-to-understand sentences. No emoji
         playYumSound();
         bouncePortrait();
         spawnBadges(["+Happiness 💖", "+Energy ⚡", "✨"], 3);
-        updateMeters(8, 14, 0, 5);
-        speakMaya(treat.reaction);
+        updateMeters(8, 12, 5);
+        speakBhanvi(treat.reaction);
       }, 720);
     }
 
@@ -1006,142 +1128,268 @@ Reply in 1 to 2 short, joyful, wholesome, easy-to-understand sentences. No emoji
     }
 
     // =========================================================================
-    // 7. STUDIO PANEL UI RENDERING & UTILITIES
+    // 7. KEEPSAKE PNG DOWNLOAD (PORTRAIT + FILTER + STICKERS + BHANVI STUDIO BORDER)
+    // =========================================================================
+    function downloadKeepsakePhoto() {
+      if (!currentPhotoUrl) {
+        showToast("Add Bhanvi's photo first to save a keepsake!");
+        return;
+      }
+      const img = new Image();
+      img.crossOrigin = "anonymous";
+      img.onload = function () {
+        const W = 900;
+        const H = 1220;
+        const PAD = 44;
+        const PHOTO_W = W - PAD * 2;
+        const PHOTO_H = 1040;
+
+        const canvas = document.createElement("canvas");
+        canvas.width = W;
+        canvas.height = H;
+        const ctx = canvas.getContext("2d");
+
+        // Warm Pearl Keepsake Card Background
+        ctx.fillStyle = "#faf6f1";
+        ctx.fillRect(0, 0, W, H);
+        ctx.strokeStyle = "#dfc8b8";
+        ctx.lineWidth = 4;
+        ctx.strokeRect(18, 18, W - 36, H - 36);
+
+        // Clip rounded photo region
+        ctx.save();
+        const r = 34;
+        ctx.beginPath();
+        ctx.moveTo(PAD + r, PAD);
+        ctx.lineTo(PAD + PHOTO_W - r, PAD);
+        ctx.quadraticCurveTo(PAD + PHOTO_W, PAD, PAD + PHOTO_W, PAD + r);
+        ctx.lineTo(PAD + PHOTO_W, PAD + PHOTO_H - r);
+        ctx.quadraticCurveTo(PAD + PHOTO_W, PAD + PHOTO_H, PAD + PHOTO_W - r, PAD + PHOTO_H);
+        ctx.lineTo(PAD + r, PAD + PHOTO_H);
+        ctx.quadraticCurveTo(PAD, PAD + PHOTO_H, PAD, PAD + PHOTO_H - r);
+        ctx.lineTo(PAD, PAD + r);
+        ctx.quadraticCurveTo(PAD, PAD, PAD + r, PAD);
+        ctx.closePath();
+        ctx.clip();
+
+        // Apply active lighting filter
+        const f = LIGHTING_FILTERS.find(x => x.id === state.filter) || LIGHTING_FILTERS[0];
+        ctx.filter = f.css || "none";
+
+        // Cover-crop portrait nicely (object-cover object-top)
+        const scale = Math.max(PHOTO_W / img.width, PHOTO_H / img.height);
+        const drawW = img.width * scale;
+        const drawH = img.height * scale;
+        const drawX = PAD + (PHOTO_W - drawW) / 2;
+        const drawY = PAD;
+        ctx.drawImage(img, drawX, drawY, drawW, drawH);
+        ctx.filter = "none";
+
+        if (f.tint && f.tint !== "transparent") {
+          ctx.fillStyle = f.tint;
+          ctx.fillRect(PAD, PAD, PHOTO_W, PHOTO_H);
+        }
+
+        // Draw Starry Frame if enabled
+        if (state.starryFrame) {
+          ctx.strokeStyle = "rgba(246, 217, 156, 0.9)";
+          ctx.lineWidth = 14;
+          ctx.strokeRect(PAD + 7, PAD + 7, PHOTO_W - 14, PHOTO_H - 14);
+        }
+
+        // Draw placed live accessory stickers
+        const frameRect = document.getElementById("portraitFrame").getBoundingClientRect();
+        const scaleRatio = frameRect.width ? (PHOTO_W / frameRect.width) : 2.4;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        placedStickers.forEach(st => {
+          const sx = PAD + (st.x / 100) * PHOTO_W;
+          const sy = PAD + (st.y / 100) * PHOTO_H;
+          ctx.font = `${Math.round(st.size * scaleRatio)}px sans-serif`;
+          ctx.fillText(st.icon, sx, sy);
+        });
+        ctx.restore();
+
+        // Editorial Keepsake Footer
+        ctx.fillStyle = "#2c221e";
+        ctx.font = "700 38px Georgia, serif";
+        ctx.textAlign = "center";
+        ctx.fillText("BHANVI STUDIO", W / 2, H - 72);
+        ctx.fillStyle = "#8c675b";
+        ctx.font = "600 18px sans-serif";
+        ctx.fillText("LIVE STYLE & TALK KEEPSAKE", W / 2, H - 38);
+
+        const a = document.createElement("a");
+        a.href = canvas.toDataURL("image/png");
+        a.download = `bhanvi-studio-${Date.now()}.png`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        playSparkleChord();
+        showToast("Keepsake PNG saved! 📸");
+      };
+      img.src = currentPhotoUrl;
+    }
+
+    // =========================================================================
+    // 8. STUDIO PANEL UI & UTILITIES
     // =========================================================================
     function setTab(tab) {
       currentTab = tab;
       document.querySelectorAll(".tab-btn").forEach(b => {
         b.className = b.dataset.tab === tab
-          ? "tab-btn studio-btn px-2.5 py-1.5 rounded-xl text-[11px] font-semibold shrink-0 bg-[#2c221e] text-[#faf6f1] shadow-sm"
-          : "tab-btn studio-btn px-2.5 py-1.5 rounded-xl text-[11px] font-semibold shrink-0 bg-transparent text-[#6e564c] hover:bg-[#efe4da]";
+          ? "tab-btn studio-btn py-2 px-1 rounded-xl text-[11px] font-semibold text-center bg-[#2c221e] text-[#faf6f1] shadow-sm"
+          : "tab-btn studio-btn py-2 px-1 rounded-xl text-[11px] font-semibold text-center bg-transparent text-[#6e564c] hover:bg-[#efe4da]";
       });
       renderPanel();
     }
 
     function renderPanel() {
       const box = document.getElementById("panelBody");
-      const footer = document.getElementById("transformFooter");
-      footer.style.display = (currentTab === "treats" || currentTab === "talk") ? "none" : "flex";
 
-      if (currentTab === "style") {
+      if (currentTab === "stickers") {
+        const hasSelected = !!placedStickers.find(s => s.uid === selectedStickerUid);
         box.innerHTML = `
-          <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold">Select Outfit</p>
-          <div class="grid grid-cols-2 gap-2">
-            ${OUTFITS.map(o => `
-              <button onclick="pickOption('outfit', '${o.id}')" class="studio-btn text-left py-2.5 px-3 rounded-xl text-xs font-semibold border ${state.outfit === o.id ? 'bg-[#2c221e] text-[#faf6f1] border-[#2c221e] shadow-sm' : 'bg-white/85 text-[#2c221e] border-[#e5d6c9] hover:bg-white'}">
-                ${o.label}
+          <div class="flex items-center justify-between gap-2 bg-white/80 border border-[#e5d6c9] rounded-2xl p-2.5">
+            <div class="text-xs font-semibold text-[#2c221e]">
+              ${basePhoto ? "Bhanvi's Photo Active" : "No Photo Added Yet"}
+              <p class="text-[10px] font-normal text-[#8c675b]">🔒 Stored privately on this device</p>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <button onclick="triggerPhotoUpload()" class="studio-btn bg-[#2c221e] text-[#faf6f1] text-[11px] font-semibold px-3 py-1.5 rounded-lg">
+                ${basePhoto ? "Change" : "Upload"}
               </button>
-            `).join("")}
+              ${basePhoto ? `<button onclick="removeSavedPhoto()" class="studio-btn bg-[#f5e3df] text-[#a24b3d] text-[11px] font-semibold px-2.5 py-1.5 rounded-lg" title="Remove Photo">Remove</button>` : ""}
+            </div>
           </div>
-          <p class="text-[11px] text-[#8c675b]">Mix outfits, hair, makeup &amp; scenes, then tap <strong>Transform Look ✨</strong> below.</p>
-        `;
-      } else if (currentTab === "hair") {
-        box.innerHTML = `
+
           <div>
-            <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold mb-2">Hairstyle</p>
-            <div class="grid grid-cols-2 gap-2">
-              ${HAIRSTYLES.map(h => `
-                <button onclick="pickOption('hairstyle', '${h.id}')" class="studio-btn text-left py-2.5 px-3 rounded-xl text-xs font-semibold border ${state.hairstyle === h.id ? 'bg-[#2c221e] text-[#faf6f1] border-[#2c221e]' : 'bg-white/85 text-[#2c221e] border-[#e5d6c9]'}">
-                  ${h.id}
+            <div class="flex items-center justify-between mb-2">
+              <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold">Instant Live Accessories (Drag to Place)</p>
+              ${placedStickers.length || state.starryFrame ? `<button onclick="clearStickers()" class="text-[11px] font-semibold text-[#a26352] hover:underline">Clear All</button>` : ""}
+            </div>
+            <div class="grid grid-cols-4 gap-2">
+              ${STICKERS.map(s => `
+                <button onclick="addSticker('${s.id}')" class="studio-btn bg-white/90 hover:bg-white border border-[#e5d6c9] rounded-xl py-2 px-1 flex flex-col items-center gap-0.5">
+                  <span class="text-2xl leading-none">${s.icon}</span>
+                  <span class="text-[10px] font-semibold text-[#2c221e] truncate w-full text-center">${s.id}</span>
+                </button>
+              `).join("")}
+              <button onclick="toggleStarryFrame()" class="studio-btn ${state.starryFrame ? 'bg-[#2c221e] text-[#faf6f1] border-[#2c221e]' : 'bg-white/90 text-[#2c221e] border-[#e5d6c9]'} border rounded-xl py-2 px-1 flex flex-col items-center gap-0.5">
+                <span class="text-2xl leading-none">🌟</span>
+                <span class="text-[10px] font-semibold truncate w-full text-center">Star Frame</span>
+              </button>
+            </div>
+
+            ${hasSelected ? `
+              <div class="mt-2.5 flex items-center justify-between bg-[#f6ebe1] border border-[#e3cfc0] rounded-xl px-3 py-1.5">
+                <span class="text-[11px] font-semibold text-[#5a463f]">Resize Selected:</span>
+                <div class="flex items-center gap-1.5">
+                  <button onclick="resizeSelectedSticker(-10)" class="studio-btn bg-white border border-[#dcc6b6] w-7 h-7 rounded-lg font-bold text-sm">−</button>
+                  <button onclick="resizeSelectedSticker(10)" class="studio-btn bg-white border border-[#dcc6b6] w-7 h-7 rounded-lg font-bold text-sm">+</button>
+                  <button onclick="removeSelectedSticker()" class="studio-btn bg-[#f5dcd7] text-[#9b3d30] text-[11px] font-semibold px-2.5 h-7 rounded-lg">Delete</button>
+                </div>
+              </div>
+            ` : ""}
+          </div>
+
+          <div>
+            <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold mb-2">Studio Mood Lighting</p>
+            <div class="flex flex-wrap gap-1.5">
+              ${LIGHTING_FILTERS.map(f => `
+                <button onclick="applyLightingFilter('${f.id}')" class="studio-btn px-3 py-1.5 rounded-full text-xs font-semibold border ${state.filter === f.id ? 'bg-[#2c221e] text-[#faf6f1] border-[#2c221e]' : 'bg-white/85 text-[#2c221e] border-[#e5d6c9]'}">
+                  ${f.id}
                 </button>
               `).join("")}
             </div>
           </div>
+        `;
+      } else if (currentTab === "ai") {
+        box.innerHTML = `
           <div>
-            <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold mb-2">Hair Color</p>
-            <div class="grid grid-cols-2 gap-2">
-              ${HAIR_COLORS.map(c => `
-                <button onclick="pickOption('hairColor', '${c.id}')" class="studio-btn flex items-center gap-2 py-2 px-3 rounded-xl text-xs font-semibold border ${state.hairColor === c.id ? 'bg-[#2c221e] text-[#faf6f1] border-[#2c221e]' : 'bg-white/85 text-[#2c221e] border-[#e5d6c9]'}">
-                  <span class="w-4 h-4 rounded-full border border-white/80 shrink-0" style="background:${c.swatch}"></span>
-                  <span>${c.id}</span>
-                </button>
+            <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold mb-1.5">Outfit</p>
+            <div class="grid grid-cols-2 gap-1.5">
+              ${AI_OUTFITS.map(o => `
+                <button onclick="pickAIOption('outfit','${o.id}')" class="studio-btn text-left py-2 px-2.5 rounded-xl text-[11px] font-semibold border ${state.outfit === o.id ? 'bg-[#2c221e] text-[#faf6f1] border-[#2c221e]' : 'bg-white/85 text-[#2c221e] border-[#e5d6c9]'}">${o.id}</button>
               `).join("")}
             </div>
           </div>
-        `;
-      } else if (currentTab === "makeup") {
-        box.innerHTML = `
-          <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold">Makeup &amp; Live Studio Glow</p>
-          <div class="grid grid-cols-1 gap-2">
-            ${MAKEUPS.map(m => `
-              <button onclick="pickOption('makeup', '${m.id}')" class="studio-btn text-left py-2.5 px-3.5 rounded-xl text-xs font-semibold border ${state.makeup === m.id ? 'bg-[#2c221e] text-[#faf6f1] border-[#2c221e]' : 'bg-white/85 text-[#2c221e] border-[#e5d6c9]'}">
-                ${m.id}
-              </button>
-            `).join("")}
+          <div>
+            <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold mb-1.5">Hairstyle</p>
+            <div class="grid grid-cols-2 gap-1.5">
+              ${AI_HAIRSTYLES.map(h => `
+                <button onclick="pickAIOption('hairstyle','${h.id}')" class="studio-btn text-left py-2 px-2.5 rounded-xl text-[11px] font-semibold border ${state.hairstyle === h.id ? 'bg-[#2c221e] text-[#faf6f1] border-[#2c221e]' : 'bg-white/85 text-[#2c221e] border-[#e5d6c9]'}">${h.id}</button>
+              `).join("")}
+            </div>
           </div>
-        `;
-      } else if (currentTab === "accessories") {
-        box.innerHTML = `
-          <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold">Jewelry &amp; Accessories</p>
-          <div class="grid grid-cols-2 gap-2">
-            ${ACCESSORIES.map(a => `
-              <button onclick="pickOption('accessory', '${a.id}')" class="studio-btn text-left py-2.5 px-3 rounded-xl text-xs font-semibold border ${state.accessory === a.id ? 'bg-[#2c221e] text-[#faf6f1] border-[#2c221e]' : 'bg-white/85 text-[#2c221e] border-[#e5d6c9]'}">
-                ${a.id}
-              </button>
-            `).join("")}
+          <div>
+            <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold mb-1.5">Cute Glam &amp; Accessories</p>
+            <div class="grid grid-cols-2 gap-1.5">
+              ${AI_GLAM.map(g => `
+                <button onclick="pickAIOption('glam','${g.id}')" class="studio-btn text-left py-2 px-2.5 rounded-xl text-[11px] font-semibold border ${state.glam === g.id ? 'bg-[#2c221e] text-[#faf6f1] border-[#2c221e]' : 'bg-white/85 text-[#2c221e] border-[#e5d6c9]'}">${g.id}</button>
+              `).join("")}
+            </div>
           </div>
-        `;
-      } else if (currentTab === "scenes") {
-        box.innerHTML = `
-          <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold">Photo Backdrop</p>
-          <div class="grid grid-cols-1 gap-2">
-            ${SCENES.map(s => `
-              <button onclick="pickOption('scene', '${s.id}')" class="studio-btn text-left py-2.5 px-3.5 rounded-xl text-xs font-semibold border ${state.scene === s.id ? 'bg-[#2c221e] text-[#faf6f1] border-[#2c221e]' : 'bg-white/85 text-[#2c221e] border-[#e5d6c9]'}">
-                ${s.id}
-              </button>
-            `).join("")}
+          <div>
+            <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold mb-1.5">Real-World Scene</p>
+            <div class="grid grid-cols-2 gap-1.5">
+              ${AI_SCENES.map(s => `
+                <button onclick="pickAIOption('scene','${s.id}')" class="studio-btn text-left py-2 px-2.5 rounded-xl text-[11px] font-semibold border ${state.scene === s.id ? 'bg-[#2c221e] text-[#faf6f1] border-[#2c221e]' : 'bg-white/85 text-[#2c221e] border-[#e5d6c9]'}">${s.id}</button>
+              `).join("")}
+            </div>
           </div>
+          <button onclick="applyAIMakeover()" class="studio-btn w-full bg-gradient-to-r from-[#c88d7c] to-[#a26352] text-white text-xs sm:text-sm font-semibold py-3 rounded-xl shadow-md">
+            Apply AI Makeover ✨
+          </button>
         `;
-      } else if (currentTab === "treats") {
+      } else if (currentTab === "feed") {
         box.innerHTML = `
-          <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold">Tap or Drag a Treat to Maya</p>
+          <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold">Tap or Drag a Treat onto the Photo</p>
           <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
             ${TREATS.map(t => `
-              <button draggable="true" ondragstart="event.dataTransfer.setData('text/plain','${t.id}')" onclick="feedTreat('${t.id}', event.clientX, event.clientY)" class="studio-btn bg-white/90 hover:bg-white border ${state.selectedTreat === t.id ? 'border-[#a36453] ring-1 ring-[#a36453]' : 'border-[#e5d6c9]'} rounded-2xl p-2.5 flex flex-col items-center gap-1">
+              <button draggable="true" ondragstart="event.dataTransfer.setData('text/plain','${t.id}')" onclick="feedTreat('${t.id}', event.clientX, event.clientY)" class="studio-btn bg-white/90 hover:bg-white border ${state.selectedTreat === t.id ? 'border-[#a26352] ring-1 ring-[#a26352]' : 'border-[#e5d6c9]'} rounded-2xl p-2.5 flex flex-col items-center gap-1">
                 <span class="text-2xl">${t.emoji}</span>
                 <span class="text-[11px] font-semibold text-[#2c221e] text-center leading-tight">${t.id}</span>
               </button>
             `).join("")}
           </div>
-          <button onclick="holdTreatPhoto()" class="studio-btn w-full bg-gradient-to-r from-[#c88d7c] to-[#a36453] text-white text-xs sm:text-sm font-semibold py-2.5 rounded-xl shadow-md">
-            Hold ${state.selectedTreat} Photo 📸
+          <button onclick="holdTreatAIPhoto()" class="studio-btn w-full bg-gradient-to-r from-[#c88d7c] to-[#a26352] text-white text-xs sm:text-sm font-semibold py-2.5 rounded-xl shadow-md">
+            Hold ${state.selectedTreat} AI Photo 📸
           </button>
         `;
       } else {
-        const quickPrompts = [
-          "Tell a mini story!",
-          "Rate my outfit!",
-          "Let's play!",
-          "Fun compliment!"
+        const quickLines = [
+          "Hi Bhanvi! You look amazing today!",
+          "Let's have a princess dance party!",
+          "Tell me a fun mini story!",
+          "You are the best stylist ever!"
         ];
         box.innerHTML = `
           <div>
-            <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold mb-2">Quick Chat with Maya</p>
-            <div class="grid grid-cols-2 gap-2">
-              ${quickPrompts.map(q => `
-                <button onclick="sendChatPrompt('${q.replace(/'/g, "\\'")}')" class="studio-btn bg-white/90 hover:bg-white border border-[#e5d6c9] rounded-xl py-2.5 px-3 text-xs font-semibold text-[#2c221e]">
-                  ${q}
+            <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold mb-2">Quick Cheerful Chat</p>
+            <div class="grid grid-cols-1 gap-2">
+              ${quickLines.map(q => `
+                <button onclick="speakBhanvi('${q.replace(/'/g, "\\'")}')" class="studio-btn text-left bg-white/90 hover:bg-white border border-[#e5d6c9] rounded-xl py-2.5 px-3.5 text-xs font-semibold text-[#2c221e]">
+                  💬 ${q}
                 </button>
               `).join("")}
             </div>
           </div>
           <div>
-            <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold mb-1.5">Ask or Say Anything</p>
+            <p class="text-[11px] uppercase tracking-[0.14em] text-[#8c675b] font-semibold mb-1.5">Custom Talk / Ask Studio Buddy</p>
             <div class="flex gap-1.5">
-              <button onclick="startVoiceChat()" class="studio-btn bg-[#efe3d6] text-[#2c221e] px-3 rounded-xl text-sm" title="Speak to Maya">🎤</button>
-              <input id="chatInput" type="text" placeholder="Say hi to Maya..." onkeydown="if(event.key==='Enter') handleChatSend()" class="flex-1 bg-white border border-[#e2d2c5] rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-[#c88d7c]" />
-              <button onclick="handleChatSend()" class="studio-btn bg-[#2c221e] text-[#faf6f1] text-xs font-semibold px-3.5 rounded-xl">Send</button>
+              <input id="chatInput" type="text" placeholder="Type something fun to say..." onkeydown="if(event.key==='Enter') handleChatSend()" class="flex-1 bg-white border border-[#e2d2c5] rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-[#c88d7c]" />
+              <button onclick="handleChatSend()" class="studio-btn bg-[#2c221e] text-[#faf6f1] text-xs font-semibold px-3.5 rounded-xl">Speak</button>
             </div>
           </div>
-          <p class="text-[11px] text-[#8c675b]">Tip: Tap the floating <strong>🎙️ Copy Me</strong> button on Maya's photo for Talking Tom-style voice echo!</p>
+          <p class="text-[11px] text-[#8c675b]">Tip: Tap the floating <strong>🎙️ Copy Me</strong> button on the photo for Talking Tom-style voice echo!</p>
         `;
       }
     }
 
-    function pickOption(key, val) {
+    function pickAIOption(key, val) {
       state[key] = val;
-      playChime(620, 0.1);
-      applyLiveVisualFilters();
+      playChime(600, 0.09);
       renderPanel();
     }
 
@@ -1153,51 +1401,19 @@ Reply in 1 to 2 short, joyful, wholesome, easy-to-understand sentences. No emoji
       sendChatPrompt(txt);
     }
 
-    function updateMeters(dMood = 0, dEnergy = 0, dStyle = 0, dStars = 0) {
+    function updateMeters(dMood = 0, dEnergy = 0, dStars = 0) {
       state.mood = Math.max(20, Math.min(100, state.mood + dMood));
       state.energy = Math.max(20, Math.min(100, state.energy + dEnergy));
-      state.style = Math.max(20, Math.min(100, state.style + dStyle));
       state.stars += dStars;
       document.getElementById("moodBar").style.width = state.mood + "%";
       document.getElementById("energyBar").style.width = state.energy + "%";
-      document.getElementById("styleBar").style.width = state.style + "%";
       document.getElementById("starCount").textContent = state.stars;
-    }
-
-    function downloadCurrentPhoto() {
-      if (!currentPortraitUrl) {
-        showToast("Wait for Maya's photo to finish loading!");
-        return;
-      }
-      const a = document.createElement("a");
-      a.href = currentPortraitUrl;
-      a.download = `maya-studio-${Date.now()}.png`;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      playChime(740, 0.12);
-      showToast("High-res photo saved! 📸");
     }
 
     function toggleMute() {
       state.muted = !state.muted;
       document.getElementById("muteBtn").textContent = state.muted ? "🔇" : "🔊";
       if (state.muted && "speechSynthesis" in window) window.speechSynthesis.cancel();
-    }
-
-    function resetStudio() {
-      state.outfit = OUTFITS[0].id;
-      state.hairstyle = HAIRSTYLES[0].id;
-      state.hairColor = HAIR_COLORS[0].id;
-      state.makeup = MAKEUPS[0].id;
-      state.accessory = ACCESSORIES[0].id;
-      state.scene = SCENES[0].id;
-      applyLiveVisualFilters();
-      renderPanel();
-      if (basePortrait) {
-        displayPortrait(basePortrait, "Signature Lavender Look", false);
-        showToast("Reset to Maya's signature look!");
-      }
     }
 
     function showToast(msg) {
@@ -1208,14 +1424,21 @@ Reply in 1 to 2 short, joyful, wholesome, easy-to-understand sentences. No emoji
       setTimeout(() => {
         t.classList.remove("opacity-100");
         t.classList.add("opacity-0");
-      }, 2600);
+      }, 2800);
     }
 
-    // Initialize Studio on Load
+    // Initialize Studio & Restore Locally Saved Photo (if present)
     window.onload = function () {
-      applyLiveVisualFilters();
-      setTab("style");
-      bootStudio();
+      setTab("stickers");
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY_PHOTO);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (parsed && parsed.data && parsed.mimeType) {
+            setBasePhoto(parsed, "Bhanvi's Photo", false);
+          }
+        }
+      } catch (e) {}
     };
   </script>
 </body>
